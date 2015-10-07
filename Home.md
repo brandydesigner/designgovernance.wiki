@@ -2,11 +2,11 @@ Just to start this off...
 
 Design governance ref links:
 IBM:
-http://www.ibm.com/design/language/framework/experience.shtml
+http://www.ibm.com/design/language/framework/experience.shtml<br>
 Material:
-https://www.google.com/design/spec/material-design/introduction.html
+https://www.google.com/design/spec/material-design/introduction.html<br>
 Lightning:
-https://www.lightningdesignsystem.com/design/layout/#role=regular&status=all
+https://www.lightningdesignsystem.com/design/layout/#role=regular&status=all<br>
 
 
 Principles over Standards:
