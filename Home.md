@@ -9,6 +9,6 @@ Lightning:
 https://www.lightningdesignsystem.com/design/layout/#role=regular&status=all
 
 
-Principles of Standards:
+Principles over Standards:
 http://www.uxmatters.com/mt/archives/2014/08/principles-over-standards.php
 
